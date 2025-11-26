@@ -1,0 +1,5 @@
+.page-pad{padding:20px}
+.item{background:#fff;padding:10px;border-radius:8px;margin:10px 0;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.actions button{margin-right:8px}
+.form input, select{display:block;width:100%;padding:8px;margin:6px 0;border:1px solid #ddd;border-radius:6px}
+.form-actions button{margin-right:8px}

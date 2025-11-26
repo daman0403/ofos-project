@@ -1,0 +1,4 @@
+.nav{display:flex;justify-content:space-between;padding:10px 20px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.logo{font-weight:700}
+.links a{margin-right:12px;text-decoration:none;color:#333}
+.links button{background:#eee;border:0;padding:6px 10px;border-radius:6px;cursor:pointer}

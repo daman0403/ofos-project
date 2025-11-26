@@ -1,0 +1,40 @@
+<div class="page-pad">
+  <h2>Menu Admin</h2>
+
+  <label>Select Restaurant</label>
+  <select [(ngModel)]="selectedRestaurant" (change)="onRestaurantChange()">
+    <option [value]="0">-- Choose --</option>
+    <option *ngFor="let r of restaurants" [value]="r.id">{{ r.name }}</option>
+  </select>
+
+  <div *ngIf="loading">Loading...</div>
+
+  <div *ngIf="!loading && items">
+    <button (click)="startCreate()">+ Add Item</button>
+
+    <div class="item" *ngFor="let it of items">
+      <div><strong>{{ it.name }}</strong> — ₹{{ it.price }} <span *ngIf="it.veg">(veg)</span></div>
+      <div class="actions">
+        <button (click)="startEdit(it)">Edit</button>
+        <button (click)="remove(it.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="editing" class="form">
+    <label>Name</label>
+    <input [(ngModel)]="editing.name" />
+    <label>Description</label>
+    <input [(ngModel)]="editing.description" />
+    <label>Price</label>
+    <input type="number" [(ngModel)]="editing.price" />
+    <label>Veg</label>
+    <input type="checkbox" [(ngModel)]="editing.veg" />
+    <label>Image URL</label>
+    <input [(ngModel)]="editing.image" />
+    <div class="form-actions">
+      <button (click)="save()">Save</button>
+      <button (click)="cancel()">Cancel</button>
+    </div>
+  </div>
+</div>

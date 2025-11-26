@@ -1,0 +1,9 @@
+<div class="page-pad">
+  <h2>My Orders</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading && orders.length===0">No orders yet</div>
+  <div *ngFor="let o of orders" class="order-card">
+    <div>Order #{{ o.id }} - ₹ {{ o.totalAmount }} - {{ o.status }}</div>
+    <div><button (click)="track(o.id)">Track</button></div>
+  </div>
+</div>

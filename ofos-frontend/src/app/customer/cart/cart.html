@@ -1,0 +1,25 @@
+<div class="page-pad">
+  <h2>Cart</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading && items.length === 0">Your cart is empty.</div>
+
+  <div *ngIf="items.length>0">
+    <div class="line" *ngFor="let it of items">
+      <div class="left">
+        <div class="name">{{ it.food.name }}</div>
+        <div class="price">₹ {{ it.food.price }}</div>
+      </div>
+      <div class="controls">
+        <button (click)="dec(it)">-</button>
+        <span>{{ it.quantity }}</span>
+        <button (click)="inc(it)">+</button>
+        <button class="rm" (click)="remove(it)">Remove</button>
+      </div>
+    </div>
+
+    <div class="summary">
+      <div>Total: ₹ {{ total() }}</div>
+      <button (click)="checkout()">Checkout</button>
+    </div>
+  </div>
+</div>

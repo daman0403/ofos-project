@@ -1,0 +1,17 @@
+ofos/target/
+ofos/.idea/
+ofos/.mvn/
+ofos/mvnw
+ofos/mvnw.cmd
+ofos/logs/
+
+# Frontend (Angular)
+ofos-frontend/node_modules/
+ofos-frontend/dist/
+ofos-frontend/.angular/
+ofos-frontend/.idea/
+
+# General
+.DS_Store
+.env
+*.log

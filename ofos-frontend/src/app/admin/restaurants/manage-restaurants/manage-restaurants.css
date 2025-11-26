@@ -1,0 +1,9 @@
+.page-pad{padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+.card{background:#fff;padding:12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.actions{margin-top:8px}
+.actions button{margin-right:8px}
+.form{margin-top:16px;background:#fff;padding:12px;border-radius:8px}
+.form input{display:block;width:100%;padding:8px;margin:6px 0;border:1px solid #ddd;border-radius:6px}
+.form-actions button{margin-right:8px;padding:8px 12px}
+.controls button{padding:8px 12px}

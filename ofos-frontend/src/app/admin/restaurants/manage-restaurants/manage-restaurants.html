@@ -1,0 +1,36 @@
+<div class="page-pad">
+  <h2>Manage Restaurants</h2>
+
+  <div *ngIf="loading">Loading...</div>
+
+  <div class="controls">
+    <button (click)="startCreate()">+ Add restaurant</button>
+  </div>
+
+  <div class="grid" *ngIf="!loading">
+    <div class="card" *ngFor="let r of list">
+      <h4>{{ r.name }}</h4>
+      <div>{{ r.cuisine }} • {{ r.address }}</div>
+      <div class="actions">
+        <button (click)="startEdit(r)">Edit</button>
+        <button (click)="remove(r.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="editing" class="form">
+    <h3>{{ (editing as any).id ? 'Edit' : 'Create' }} Restaurant</h3>
+    <label>Name</label>
+    <input [(ngModel)]="editing.name" name="rname"/>
+    <label>Address</label>
+    <input [(ngModel)]="editing.address" name="raddress"/>
+    <label>Cuisine</label>
+    <input [(ngModel)]="editing.cuisine" name="rcuisine"/>
+    <label>Image URL</label>
+    <input [(ngModel)]="editing.image" name="rimage"/>
+    <div class="form-actions">
+      <button (click)="save()">Save</button>
+      <button (click)="cancel()">Cancel</button>
+    </div>
+  </div>
+</div>

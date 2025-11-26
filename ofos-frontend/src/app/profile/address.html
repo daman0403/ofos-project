@@ -1,0 +1,24 @@
+<div class="page-pad">
+  <h2>Addresses</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading">
+    <button (click)="startCreate()">+ Add</button>
+    <div *ngFor="let a of addresses" class="addr">
+      <div>{{ a.line1 }}, {{ a.city }} - {{ a.zipcode }}</div>
+      <div><button (click)="edit(a)">Edit</button> <button (click)="remove(a.id)">Delete</button></div>
+    </div>
+
+    <div *ngIf="model" class="form">
+      <label>Line1</label>
+      <input [(ngModel)]="model.line1" />
+      <label>City</label>
+      <input [(ngModel)]="model.city" />
+      <label>Zipcode</label>
+      <input [(ngModel)]="model.zipcode" />
+      <div>
+        <button (click)="save()">Save</button>
+        <button (click)="cancel()">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>

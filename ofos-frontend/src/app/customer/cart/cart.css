@@ -1,0 +1,5 @@
+.page-pad{padding:20px}
+.line{display:flex;justify-content:space-between;align-items:center;padding:10px;background:#fff;margin-bottom:8px;border-radius:8px}
+.controls button{margin:0 6px;padding:6px 8px}
+.rm{background:#f44336;color:#fff;border:0;padding:6px 8px;border-radius:6px}
+.summary{margin-top:12px;display:flex;justify-content:space-between;align-items:center}

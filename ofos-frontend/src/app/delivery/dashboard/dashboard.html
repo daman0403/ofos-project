@@ -1,0 +1,13 @@
+<div class="page-pad">
+  <h2>Delivery Dashboard</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading && orders.length===0">No assigned orders</div>
+
+  <div *ngFor="let o of orders" class="order-card">
+    <div>Order #{{ o.id }} — {{ o.status }} — ₹{{ o.totalAmount }}</div>
+    <div class="actions">
+      <button (click)="markOutForDelivery(o)">Out for delivery</button>
+      <button (click)="markDelivered(o)">Delivered</button>
+    </div>
+  </div>
+</div>

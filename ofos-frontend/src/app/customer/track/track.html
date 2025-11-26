@@ -1,0 +1,9 @@
+<div class="page-pad">
+  <h2>Track Order</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading && order">
+    <div>Order #{{ order.id }}</div>
+    <div>Status: {{ order.status }}</div>
+    <div>Total: ₹ {{ order.totalAmount }}</div>
+  </div>
+</div>

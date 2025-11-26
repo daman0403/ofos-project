@@ -1,0 +1,5 @@
+<div class="page-pad">
+  <h2>Checkout</h2>
+  <div *ngIf="message">{{ message }}</div>
+  <button [disabled]="loading" (click)="place()">{{ loading ? 'Placing...' : 'Place Order' }}</button>
+</div>

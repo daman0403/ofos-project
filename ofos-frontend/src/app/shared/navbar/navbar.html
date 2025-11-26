@@ -1,0 +1,9 @@
+<nav class="nav">
+  <div class="logo">OFOS</div>
+  <div class="links">
+    <a routerLink="/customer/dashboard">Customer</a>
+    <a routerLink="/admin/dashboard">Admin</a>
+    <a routerLink="/delivery/dashboard">Delivery</a>
+    <button *ngIf="isLogged()" (click)="logout()">Logout</button>
+  </div>
+</nav>

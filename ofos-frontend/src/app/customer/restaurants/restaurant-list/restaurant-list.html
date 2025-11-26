@@ -1,0 +1,14 @@
+<div class="page-pad">
+  <h2>Restaurants</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div class="grid" *ngIf="!loading">
+    <div class="card" *ngFor="let r of restaurants">
+      <div class="img" *ngIf="r.image"><img [src]="r.image" alt="{{r.name}}" /></div>
+      <div class="body">
+        <h3>{{ r.name }}</h3>
+        <p>{{ r.cuisine }} • {{ r.address }}</p>
+        <a [routerLink]="['/customer/restaurants', r.id]">View menu</a>
+      </div>
+    </div>
+  </div>
+</div>

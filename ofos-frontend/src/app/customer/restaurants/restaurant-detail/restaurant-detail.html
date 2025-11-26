@@ -1,0 +1,21 @@
+<div class="page-pad">
+  <h2>Menu</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading">
+    <div class="menu-grid">
+      <div class="menu-card" *ngFor="let i of items">
+        <div class="left">
+          <img *ngIf="i.image" [src]="i.image" alt="{{i.name}}">
+        </div>
+        <div class="right">
+          <h4>{{ i.name }} <small *ngIf="i.veg">veg</small></h4>
+          <p>{{ i.description }}</p>
+          <div class="row">
+            <div>₹ {{ i.price }}</div>
+            <button (click)="add(i)">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
